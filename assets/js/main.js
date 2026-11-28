@@ -452,6 +452,16 @@
       .then(() => setTimeout(finishLoading, Math.max(0, 1250 - (performance.now() - started))));
   }
 
+  // gallery: on narrow screens the intro sits above the swipe track, not inside it
+  (() => {
+    const pin = $('.gallery__pin'), track = $('.gallery__track'), intro = $('.gallery__intro');
+    if (!pin || !track || !intro) return;
+    const q = matchMedia('(max-width: 960px)');
+    const place = () => q.matches ? pin.insertBefore(intro, track) : track.insertBefore(intro, track.firstChild);
+    place();
+    q.addEventListener('change', () => { place(); if (window.ScrollTrigger) ScrollTrigger.refresh(); });
+  })();
+
   if (!animate) {
     // static fallback: show final numbers, start nothing else
     return;
