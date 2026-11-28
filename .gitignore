@@ -1,0 +1,7 @@
+# design references (third-party screenshots) — not part of the site
+reffs/
+
+# local tooling
+.claude/
+.DS_Store
+Thumbs.db
