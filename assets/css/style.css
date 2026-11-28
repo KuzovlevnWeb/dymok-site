@@ -119,7 +119,7 @@ svg { flex: none; }
 #reviews-title { --fit: 3.75; }
 #gallery-title { --fit: 5.3; }
 #contacts-title { --fit: 6.3; }
-.display .line { display: block; overflow: hidden; padding: .16em .1em .06em 0; margin: -.12em 0 -.06em; }
+.display .line { display: block; overflow: hidden; padding: .16em .12em .1em; margin: -.12em -.12em -.1em; }
 .display .line > span { display: inline-block; }
 
 .eyebrow {
@@ -348,7 +348,8 @@ html.is-loaded .preloader__inner { opacity: 0; transform: translateY(-30px); tra
   color: var(--paper); margin: .05em 0 .32em;
   text-shadow: 0 20px 60px rgba(20, 2, 0, .35);
 }
-.hero__title .line { display: block; overflow: hidden; padding: .06em .12em .05em 0; margin-bottom: -.07em; }
+.hero__title .line { display: block; overflow: hidden; padding: .08em .16em .14em; margin: -.02em -.16em -.16em; }
+.hero__title.is-done .line { overflow: visible; }
 .hero__title .accent { color: var(--ember); }
 .hero__title .char { display: inline-block; will-change: transform; }
 .hero__lead { max-width: 30rem; font-size: clamp(1.08rem, 1.3vw, 1.25rem); line-height: 1.5; color: rgba(255, 250, 240, .86); }

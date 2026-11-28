@@ -255,6 +255,7 @@
       line.appendChild(s);
     }
   });
+  if (!animate) $('.hero__title')?.classList.add('is-done');
 
   /* ---------------------------------------------------------
      Smooth scroll (Lenis) + anchors
@@ -418,7 +419,7 @@
   let heroTl = null;
   if (animate) {
     gsap.registerPlugin(ScrollTrigger);
-    heroTl = gsap.timeline({ paused: true, defaults: { ease: 'expo.out' } });
+    heroTl = gsap.timeline({ paused: true, defaults: { ease: 'expo.out' }, onComplete: () => $('.hero__title')?.classList.add('is-done') });
     heroTl
       .from('.hero__title .char', { yPercent: 120, rotate: 7, opacity: 0, filter: 'blur(12px)', duration: 1.4, stagger: 0.035 }, 0)
       .from('.nav__inner', { y: -40, opacity: 0, duration: 1.2 }, 0.15)
