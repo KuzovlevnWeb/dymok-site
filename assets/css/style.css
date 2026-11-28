@@ -112,7 +112,7 @@ svg { flex: none; }
   font-size: min(clamp(2.9rem, 6.6vw, 6.8rem), calc(100cqi / var(--fit, 4.6)));
 }
 /* heading columns are size containers, so headings scale with the column, not the window */
-.section-head > div, .assorti__copy, .shawarma__copy, .reviews__head > div, .gallery__intro, .contacts__main { container-type: inline-size; }
+.section-head > div, .assorti__copy, .shawarma__copy, .reviews__title-col, .gallery__intro, .contacts__main { container-type: inline-size; }
 #menu-title { --fit: 4.65; }
 #assorti-title { --fit: 5.6; }
 #shawarma-title { --fit: 6.9; }
